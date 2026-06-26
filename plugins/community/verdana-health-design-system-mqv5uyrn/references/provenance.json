@@ -1,0 +1,19 @@
+{
+  "candidateId": "ff6f0346-a3c2-4a76-9d1d-8527c15eda13",
+  "projectId": "273589df-25bc-4460-b97e-af7002a415b1",
+  "runId": "cdae7ead-2993-4c82-84dd-0d877ab8f59e",
+  "conversationId": "fba4dc7b-7c8c-49d9-8e4b-971827c94d08",
+  "provenance": {
+    "summary": "Detected from mqv5jbs0-verdana-health-design-system-DESIGN.md after a successful run.",
+    "detectedAt": 1782492043240
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mqv5jbs0-verdana-health-design-system-DESIGN.md",
+      "label": "mqv5jbs0-verdana-health-design-system-DESIGN.md",
+      "size": 6392,
+      "copied": true
+    }
+  ]
+}
